@@ -1,0 +1,1285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  border: 1px solid #504d4d;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: #ffffff;
+  background: #111111;
+}
+
+.hesh{
+  color: #f58a18;
+}
+
+.hading {
+  font-family: cursive;
+  margin-top: 10px;
+  padding: 7px;
+  text-align: center;
+  text-decoration: #f58a18 underline;
+  transition-duration: 1s;
+}
+
+.hading:hover {
+  transform: translateY(-5px);
+  transition-duration: 1s;
+}
+
+.blackIcone {
+  background-color: burlywood;
+}
+
+.navbar {
+  width: 100%;
+  max-width: 100%;
+  height: 60px;
+  padding: 10px;
+  margin: auto;
+  border-bottom: 2px solid #222222;
+  background: #111111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0px;
+  z-index: 2;
+}
+
+.brandname {
+  text-align: center;
+  color: #ffffff;
+  font-size: 2.1em;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.brandname span {
+  color: #f58a18;
+}
+
+.Section {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.Section li {
+  list-style: none;
+  font-weight: 500;
+}
+
+.Section li a {
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 8px 12px;
+  text-decoration: none;
+  list-style: none;
+  color: #ffffff;
+}
+
+.Section li a:hover {
+  background: #f58a18;
+  color: #222222;
+}
+
+.Contact_link {
+  background: #f58a18;
+  color: #222222;
+}
+
+.Contact_link:hover {
+  padding: 4.667px 8.667px;
+  background-color: #222222 !important;
+  color: #ffffff !important;
+  border: 3.667px solid #f58a18 !important;
+  box-sizing: border-box;
+}
+
+/*  ------------------------------------------------  hero -----------------------------------------------     */
+
+#About {
+  border-bottom: 2px solid #222222;
+  width: 95%;
+  margin: auto;
+  margin-top: 40px;
+  display: flex;
+}
+/*----------------------------------------------------- hero left------------------------------------- */
+.ab_left {
+  margin-bottom: 20px;
+  width: 65%;
+  height: 300px;
+}
+
+.ab-hading {
+  font-family: cursive;
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.ab-hading2 {
+  color: #f58a18;
+}
+
+.ab_left article {
+  margin-top: 14px;
+  font-weight: 200;
+  font-family: cursive;
+  line-height: 25px;
+}
+
+.hero-botton-box {
+  margin-top: 20px;
+  width: 50%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-botton {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #f58a18;
+  font-weight: 400;
+  margin-left: 10px;
+  padding: 7px;
+  border-radius: 12px;
+}
+.hero-botton:hover {
+  transform: translateY(-3px);
+}
+
+.botton2 {
+  color: #ffffff;
+  background-color: #111111;
+  border: 1px solid #cccccc;
+}
+
+/*  ------------------------------------------------  hero right -----------------------------------------------     */
+
+.ab_right {
+  width: 35%;
+  margin-bottom: 20px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-img {
+  height: 95%;
+  width: 305.8px;
+}
+
+.hero-img img {
+  height: 100%;
+  width: 100%;
+  border-radius: 15px;
+  transition-duration: 3s;
+  z-index: 2;
+}
+
+.hero-img img:hover {
+  transform: scale(1.11);
+  transition-duration: 3s;
+}
+
+.hero-img img:active {
+  transform: scale(2) translateX(-50%) translateY(20%);
+  transition-duration: 3s;
+}
+
+/*  ------------------------------------------------  Experience/Education left -----------------------------------------------     */
+
+#Experience_Education {
+  border-bottom: 2px solid #222222;
+  width: 95%;
+  margin: auto;
+}
+
+.ex_ed-left {
+  width: 50%;
+}
+
+#Experience_Education ul {
+  /* border: 2px solid white; */
+  margin: 20px 4px;
+}
+
+#Experience_Education ul li {
+  /* border: 1px solid #222222; */
+  height: 40px;
+  font-weight: 500;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.li-hightlite {
+  color: #f58a18;
+  font-weight: 800;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.ex_ed {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+/* ----------------------------------------Experience/Education right-------------------------------------------- */
+
+.ex_ed-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Certificate_img {
+  height: 550px;
+}
+
+.Certificate_img img {
+  height: 100%;
+  transform: rotate(20deg);
+  transition-duration: 3s;
+  z-index: 0;
+}
+
+.Certificate_img img:hover {
+  transform: rotate(0deg);
+  transition-duration: 3s;
+}
+
+/*  ------------------------------------------------  siklls -----------------------------------------------     */
+
+#Skills ul {
+  border-bottom: 2px solid #222222;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+@keyframes iconbox_move {
+  0% {
+    transform: rotate(8deg);
+  }
+  100% {
+    transform: rotate(-8deg);
+  }
+}
+
+#Skills ul li {
+  background-color: #f58a18;
+  border-radius: 15px;
+  width: 12%;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  animation: iconbox_move 3s ease-in 0s infinite alternate;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+@keyframes icone_move {
+  0% {
+    transform: rotate(30deg);
+  }
+  100% {
+    transform: rotate(-30deg);
+  }
+}
+
+.Skills_icons {
+  height: 40px;
+  border-radius: 30%;
+  width: 40px;
+  animation: icone_move 3s ease-in 0s infinite alternate;
+}
+
+.skills_title {
+  font-family: monospace;
+  color: #111111;
+  font-weight: 900;
+}
+/* ---------------------------------------projects----------------------------------------- */
+
+#Project {
+  background-image: url("images/projectbagraung.png");
+  background-size: cover;
+  border-bottom: 2px solid #222222;
+  padding: 10px;
+  width: 100%;
+  margin: auto;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-bottom: 35px;
+}
+
+.projectcard {
+  border: 2px solid #504d4d;
+  border-radius: 15px;
+  width: 30%;
+  height: 450px;
+  padding: 9px ;
+}
+
+.projectimage {
+  width: 95%;
+  margin: auto;
+  height: 200px;
+}
+
+.projectimage img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.projectname {
+  text-align: center;
+  font-weight: 700;
+  font-size: 25px;
+  color: #f58a18;
+  font-family: cursive;
+}
+
+.projectdec {
+  font-size: 14px;
+  font-family: cursive;
+  font-weight: 400;
+  height: 60px;
+  overflow: hidden;
+  text-align: center;
+  width: 95%;
+  margin-bottom: 3px;
+}
+
+.technology {
+  border: 2px solid #222222;
+  height: 80px;
+  width: 95%;
+  margin: 5px auto;
+  border-radius: 12px;
+}
+
+.technologyname {
+  text-align: center;
+  font-weight: 700;
+  font-size: small;
+  color: #cccccc;
+  font-family: cursive;
+}
+
+.technology ul {
+  height: 70%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  overflow: hidden;
+}
+
+.technology ul li {
+  list-style: none;
+}
+
+.technology ul li img {
+  list-style: none;
+  height: 40px;
+  border-radius: 12px;
+}
+
+.project_view_botton {
+  /* border: 2px solid #f58a18; */
+  background-color: #f58a18;
+  text-align: center;
+  text-decoration: none;
+  color: #111111;
+  font-weight: 600;
+  display: block;
+  width: 95%;
+  margin: auto;
+  padding: 7px;
+  border-radius: 12px;
+}
+
+/* --------------------------------------------contact------------------------------------------------ */
+
+#Contact {
+  background-image: url("images/form_bagraund.png");
+  background-size: cover;
+  border-bottom: 2px solid #504d4d;
+  width: 100%;
+  margin: auto;
+  height: 625px;
+  padding: 20px 5px ;
+  display: flex;
+}
+
+.contactbox_left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.contactbox_left p {
+  margin-bottom: 4px;
+  font-family: cursive;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.contactbox_form {
+  border: 2px solid #504d4d;
+  border-radius: 15px;
+  padding: 6px;
+  width: 70%;
+  height: 70%;
+}
+
+.contactbox_form label {
+  font-family: cursive;
+  font-weight: 700;
+  display: block;
+  text-align: center;
+  margin: 5px 5px;
+  padding: 5px;
+  text-decoration: 2px #f58a18 underline;
+}
+
+.inputs {
+  border: 2px solid #504d4d;
+  border-radius: 9px;
+  font-family: cursive;
+  font-weight: 700;
+  color: #ffffff;
+  background: #504d4d82;
+  display: block;
+  width: 95%;
+  margin: 7px auto;
+  height: 35px;
+  text-align: center;
+}
+
+.contactbox_form textarea {
+  height: 60px;
+  overflow: auto;
+}
+
+.submit {
+  border: 2px solid #f58a18;
+  border-radius: 7px;
+  background-color: #f58a18;
+  color: #ffffff;
+  font-family: cursive;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  width: 95%;
+  display: block;
+  margin: 7px auto;
+  height: 30px;
+  padding: 4px;
+}
+
+.contactbox_right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* border: 2px solid rgb(223, 209, 13); */
+  width: 50%;
+}
+
+.contactboximage {
+  background-image: url("images/contactphoto.png");
+  background-size: cover;
+  border-radius: 15px;
+  width: 80%;
+  height: 80%;
+}
+
+/* --------------------------------------footer---------------------------------------------- */
+
+footer {
+  border: 1px solid #504d4d;
+  height: 183px;
+  padding-top: 15px;
+}
+
+.footer_hading {
+  font-family: cursive;
+  font-size: 25px;
+  /* padding: 7px; */
+  text-align: center;
+}
+
+.hesh{
+  color: #f58a18;
+}
+
+.footer_links {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 100px;
+  border-bottom: 2px solid #504d4d;
+}
+
+.info {
+  width: 40%;
+}
+
+.info p {
+  margin-top: 10px;
+  text-align: center;
+  font-family: cursive;
+  font-weight: 500;
+}
+
+.socialmedia {
+  width: 30%;
+}
+
+.socialmedia ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.socialmedia ul li {
+  height: 40px;
+  list-style: none;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-family: cursive;
+}
+
+.socialmedia ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.socialmedia ul li img {
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.footer_contactbox {
+  width: 30%;
+  margin: auto;
+}
+
+.footer_contactbox ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer_contactbox ul li {
+  height: 40px;
+  width: 200px;
+  list-style: none;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  font-family: cursive;
+}
+
+.footer_contactbox ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.footer_contactbox ul li img {
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.githubicon {
+  background-color: #fff;
+  border-radius: 5px;
+}
+
+.copyright {
+  text-align: center;
+  font-family: cursive;
+  font-weight: 100;
+  font-size: 12px;
+}
+
+@media(min-width: 481px) and (max-width: 768px){
+  .navbar {
+    justify-content: center;
+  }
+
+  .brandname {
+    font-size: 2em;
+  }
+
+  .Section {
+    display: none;
+  }
+
+  /*  ------------------------------------------------  hero -----------------------------------------------     */
+
+  #About {
+    flex-direction: column-reverse;
+  }
+
+  /*----------------------------------------------------- hero left------------------------------------- */
+  .ab_left {
+    margin-bottom: 0px;
+    width: 100%;
+  }
+
+  .ab_left article {
+    margin-top: 1px;
+    font-weight: 400;
+  }
+
+  .hero-botton-box {
+    margin-top: 10px;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+
+  .hero-botton {
+    height: 44px;
+    width: 50%;
+    text-align: center;
+    font-weight: 700;
+    padding: 12px;
+  }
+
+  /*  ------------------------------------------------  hero right -----------------------------------------------     */
+
+  .ab_right {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-img {
+    height: auto;
+    width: 95%;
+  }
+
+  .hero-img img:active {
+    transform: scale(3);
+    transition-duration: 3s;
+  }
+
+  /*  ------------------------------------------------  Experience/Education left -----------------------------------------------     */
+  .ex_ed {
+    flex-direction: column-reverse;
+  }
+
+  .ex_ed-left {
+    width: 100%;
+  }
+
+  #Experience_Education ul {
+    margin: 10px 0px;
+  }
+
+  #Experience_Education ul li {
+    height: 35px;
+    font-size: 17.6px;
+    font-family: cursive;
+    font-weight: 900;
+  }
+
+  .li-hightlite {
+    font-size: 17.69px;
+    font-family: cursive;
+  }
+
+  /* ----------------------------------------Experience/Education right-------------------------------------------- */
+
+  .ex_ed-right {
+    width: 100%;
+  }
+
+  .Certificate_img img {
+    transform: rotate(0deg);
+  }
+
+  .Certificate_img img:hover {
+    transform: scale(1.5);
+    transition-duration: 2s;
+  }
+
+  /*  ------------------------------------------------  siklls -----------------------------------------------     */
+
+  #Skills ul {
+    gap: 20px;
+  }
+
+  #Skills ul li {
+    width: 120px;
+    height: 120px;
+  }
+
+  .skills_title {
+    text-wrap: nowrap;
+    font-size: 10.5px;
+  }
+
+  /* ---------------------------------------projects----------------------------------------- */
+
+  #Project{
+    width: 100%;
+  }
+
+  .projects {
+    width: 100%;
+    background: #000;
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .projectcard {
+    width: 90%;
+    height: 510px;
+  }
+
+  .projectimage {
+    height: 250px;
+  }
+
+  .projectname {
+    font-weight: 900;
+    font-size: 29px;
+    margin: 5px;
+  }
+
+  .projectdec {
+    font-size: 18px;
+    font-weight: 500;
+    height: 65px;
+  }
+
+  .technologyname {
+    font-size: 18px;
+  }
+
+  .project_view_botton {
+    font-weight: 900;
+    padding: 6px;
+  }
+
+  /* --------------------------------------------contact------------------------------------------------ */
+
+  #Contact {
+    height: auto;
+    flex-direction: column-reverse;
+  }
+
+  .contactbox_left {
+    width: 100%;
+  }
+
+  .contactbox_left p {
+    font-size: 16px;
+  }
+
+  .contactbox_form {
+    width: 80%;
+    height: 90%;
+  }
+
+  .contactbox_form label {
+    font-size: 24px;
+  }
+
+  .inputs {
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .contactbox_form textarea {
+    font-size: 20px;
+  }
+
+  .submit {
+    font-weight: 900;
+    font-size: 18px;
+    height: 40px;
+  }
+
+  .contactbox_right {
+    height: 500px;
+    width: 100%;
+  }
+
+  .contactboximage {
+    width: 90%;
+    height: 90%;
+  }
+
+  /* --------------------------------------footer---------------------------------------------- */
+
+  footer {
+      height: 280px;
+  }
+
+  .footer_hading {
+    font-size: 40px;
+    }
+
+  .footer_links {
+    flex-direction: column;
+    justify-content: center;
+       gap: 20px;
+      }
+
+  .info {
+    width: 100%;
+  }
+
+  .info p {
+     font-weight: 500;
+     font-size: 18px;
+  }
+
+  .socialmedia {
+    width: 100%;
+  }
+
+  .socialmedia ul {
+      flex-direction: row;
+      justify-content: space-evenly;
+  }
+
+  .socialmedia ul li {
+    height: 35px;
+     flex-wrap: nowrap;
+      }
+
+  .socialmedia ul li a {
+  font-size: large;
+}
+
+  .socialmedia ul li img {
+    height: 30px;
+    width: 30px;
+    }
+    
+    .footer_contactbox {
+    width: 100%;
+    }
+
+  .footer_contactbox ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+   }
+
+  .footer_contactbox ul li {
+    height: 30px;
+    width: 160px;
+   justify-content: space-evenly ;
+   }
+
+  .footer_contactbox ul li a {
+  font-size: large;
+  margin-left: 4px;  
+  margin-bottom: 20px;
+   padding-top: 4px;
+  }
+
+  .copyright {
+     font-weight: 300;
+    font-size: 13px;
+  }
+}
+ /* =====================================================
+   RESPONSIVE CSS - paste this at the very bottom of style.css
+   ===================================================== */
+
+/* ---------- All screens ---------- */
+
+/* Prevent sideways scrolling caused by image hover zoom */
+main {
+  overflow-x: clip;
+}
+
+/* Keep headings from hiding behind the navbar when a menu link is clicked */
+main section {
+  scroll-margin-top: 60px;
+}
+
+/* ---------- Tablet and mobile (up to 1024px): remove fixed heights ---------- */
+@media (max-width: 1024px) {
+  .ab_left,
+  .ab_right,
+  .projectcard,
+  #Contact,
+  .contactbox_form,
+  footer {
+    height: auto;
+  }
+
+  .hero-img {
+    height: auto;
+    max-width: 100%;
+  }
+
+  .hero-img img {
+    height: auto;
+  }
+
+  /* Keep the certificate inside the screen */
+  .Certificate_img {
+    height: auto;
+    width: 100%;
+    text-align: center;
+    padding: 20px 10px;
+  }
+
+  .Certificate_img img {
+    height: auto;
+    width: 100%;
+    max-width: 400px;
+  }
+
+  /* Wrap technology icons to the next line when space is tight */
+  .technology {
+    height: auto;
+  }
+
+  .technology ul {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+  }
+
+  footer {
+    padding-bottom: 8px;
+  }
+}
+
+/* ---------- Tablets and small laptops (769px - 1024px) ---------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .brandname {
+    font-size: 1.5em;
+  }
+
+  .Section {
+    gap: 0;
+  }
+
+  .Section li a {
+    font-size: 14px;
+    padding: 6px 8px;
+  }
+
+  .hero-botton-box {
+    width: 100%;
+  }
+
+  #Experience_Education ul li {
+    height: auto;
+    min-height: 40px;
+    display: block;
+  }
+
+  #Skills ul {
+    gap: 22px;
+  }
+
+  #Skills ul li {
+    width: 130px;
+  }
+
+  /* 2 project cards per row */
+  .projectcard {
+    width: 46%;
+  }
+
+  .contactbox_form {
+    width: 90%;
+  }
+
+  .footer_links {
+    gap: 20px;
+  }
+}
+
+/* ---------- Phones (up to 480px): your mobile layout ----------
+   Copied from your mobile media query, so phones get the column layout */
+@media (max-width: 480px) {
+  .navbar { justify-content: center; }
+  .brandname { font-size: 2em; }
+  .Section { display: none; }
+
+  /* Hero: image on top, text below */
+  #About { flex-direction: column-reverse; }
+  .ab_left { margin-bottom: 0; width: 100%; }
+  .ab_left article { margin-top: 1px; font-weight: 400; }
+  .hero-botton-box { margin-top: 10px; width: 100%; height: 70px; justify-content: space-evenly; }
+  .hero-botton { height: 44px; width: 50%; text-align: center; font-weight: 700; padding: 12px; }
+  .ab_right { width: 100%; }
+  .hero-img { width: 95%; }
+  .hero-img img:active { transform: scale(3); }
+
+  /* Experience and education */
+  .ex_ed { flex-direction: column-reverse; }
+  .ex_ed-left, .ex_ed-right { width: 100%; }
+  #Experience_Education ul { margin: 10px 0; }
+  #Experience_Education ul li { font-family: cursive; font-weight: 900; }
+  .li-hightlite { font-family: cursive; }
+  .Certificate_img img { transform: rotate(0deg); }
+  .Certificate_img img:hover { transform: scale(1.5); transition-duration: 2s; }
+
+  /* Projects */
+  .projects { width: 100%; background: #000; justify-content: center; }
+  .projectname { font-weight: 900; margin: 5px; }
+  .projectdec { font-weight: 500; }
+  .technologyname { font-size: 18px; }
+  .project_view_botton { font-weight: 900; padding: 6px; }
+
+  /* Contact */
+  #Contact { flex-direction: column-reverse; }
+  .contactbox_left, .contactbox_right { width: 100%; }
+  .contactbox_left p { font-size: 16px; }
+  .inputs { height: 40px; }
+  .submit { font-weight: 900; font-size: 18px; height: 40px; }
+  .contactboximage { width: 90%; height: 90%; }
+
+  /* Footer */
+  .footer_links { flex-direction: column; justify-content: center; gap: 20px; }
+  .info, .socialmedia, .footer_contactbox { width: 100%; }
+  .info p { font-weight: 500; }
+  .socialmedia ul { flex-direction: row; justify-content: space-evenly; }
+  .footer_contactbox ul { flex-wrap: wrap; }
+  .copyright { font-weight: 300; font-size: 13px; }
+}
+
+/* ---------- Phones: smaller sizes for narrow screens ---------- */
+@media (max-width: 480px) {
+  .projectcard,
+  .contactbox_form,
+  footer {
+    height: auto;
+  }
+
+  .brandname {
+    font-size: 1.7em;
+  }
+
+  .ab-hading {
+    font-size: clamp(30px, 10vw, 44px);
+  }
+
+  .hero-botton-box {
+    gap: 10px;
+  }
+
+  #Experience_Education ul li {
+    height: auto;
+    min-height: 35px;
+    display: block;
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+
+  .li-hightlite {
+    font-size: 16px;
+  }
+
+  /* Skills: 3 boxes per row */
+  #Skills ul {
+    padding: 20px 8px;
+    gap: 16px;
+  }
+
+  #Skills ul li {
+    width: 28%;
+    height: 110px;
+  }
+
+  .skills_title {
+    text-wrap: wrap;
+    overflow-wrap: anywhere;
+    text-align: center;
+    padding: 0 3px;
+  }
+
+  .projectcard {
+    width: 100%;
+  }
+
+  .projectimage {
+    height: 190px;
+  }
+
+  .projectname {
+    font-size: 24px;
+  }
+
+  /* Show the full description without cutting it off */
+  .projectdec {
+    height: auto;
+    font-size: 15px;
+  }
+
+  .technology ul li img {
+    height: 32px;
+  }
+
+  /* Contact form */
+  .contactbox_form {
+    width: 95%;
+  }
+
+  .contactbox_form label {
+    font-size: 18px;
+  }
+
+  .inputs,
+  .contactbox_form textarea {
+    font-size: 16px; /* iPhone zooms in if this is below 16px */
+  }
+
+  .contactbox_right {
+    height: 340px;
+  }
+
+  /* Footer */
+  .footer_hading {
+    font-size: 30px;
+  }
+
+  .info p {
+    font-size: 16px;
+  }
+
+  .socialmedia ul {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .footer_contactbox ul {
+    flex-direction: column;
+  }
+
+  .footer_contactbox ul li {
+    width: auto;
+    height: 40px;
+  }
+
+  .socialmedia ul li a,
+  .footer_contactbox ul li a {
+    font-size: 15px;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* ---------- Large screens / monitors (1440px and up) ---------- */
+@media (min-width: 1440px) {
+  /* Keep content centered instead of stretching too wide */
+  #About,
+  #Experience_Education,
+  #Skills ul,
+  .projects,
+  .footer_links {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Full-width background with centered content */
+  #Contact {
+    padding-left: calc((100% - 1400px) / 2);
+    padding-right: calc((100% - 1400px) / 2);
+  }
+
+  .ab_left {
+    height: auto;
+    min-height: 300px;
+  }
+
+  .ab_left article {
+    font-size: 19px;
+    line-height: 32px;
+    max-width: 800px;
+  }
+
+  #Skills ul li {
+    width: 150px;
+  }
+}
+
+/* ---------- Very large screens (1920px and up) ---------- */
+@media (min-width: 1920px) {
+  #About,
+  #Experience_Education,
+  #Skills ul,
+  .projects,
+  .footer_links {
+    max-width: 1700px;
+  }
+
+  #Contact {
+    padding-left: calc((100% - 1700px) / 2);
+    padding-right: calc((100% - 1700px) / 2);
+  }
+
+  .Section li a {
+    font-size: 19px;
+  }
+
+  .projectdec {
+    font-size: 17px;
+    height: 75px;
+  }
+}
